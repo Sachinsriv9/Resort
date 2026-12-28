@@ -1,0 +1,335 @@
+/* ==========================================================================
+   Arya Lawn — Responsive Adjustments
+   Tested breakpoints: 1920, 1366, 1024, 768, 430, 375, 320px
+   ========================================================================== */
+
+/* Large desktops */
+@media (min-width: 1440px) {
+  :root {
+    --container-max: 1320px;
+  }
+}
+
+/* Small laptops & landscape tablets */
+@media (max-width: 1080px) {
+  .nav-list {
+    gap: 1.75rem;
+  }
+
+  .nav-left {
+    gap: 0.9rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .events-featured {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .events-other {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .event-list-item:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .event-list-item:nth-child(-n + 2) {
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .reasons-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .g-reviews-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-card,
+  .gallery-card.is-half {
+    grid-column: span 6;
+  }
+
+  .gallery-card.is-wide {
+    grid-column: span 12;
+  }
+}
+
+/* Tablets & Mobile Navigation Switch */
+@media (max-width: 920px) {
+  :root {
+    --nav-height: 74px;
+  }
+
+  .nav-inner {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .nav-desktop,
+  .nav-right .nav-cta {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .venue-strip-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .venue-strip-item:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .venue-strip-item:nth-child(-n + 2) {
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .about-grid,
+  .facility-row,
+  .location-grid,
+  .location-grid--home,
+  .contact-grid,
+  .video-featured-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .form-grid--wide,
+  .venue-details-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .video-reels-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .facility-row--reverse .facility-media,
+  .facility-row--reverse .facility-content {
+    order: initial;
+  }
+
+  .about-accent-box {
+    margin-top: -1.5rem;
+    margin-right: 1rem;
+  }
+
+  .amenities-strip {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .preview-tile--wide,
+  .preview-tile--narrow,
+  .preview-tile--third,
+  .preview-tile--half {
+    grid-column: span 6;
+    aspect-ratio: 4 / 3;
+  }
+}
+
+/* Mobile Portrait (up to 640px) */
+@media (max-width: 640px) {
+  :root {
+    --nav-height: 68px;
+    --section-space: 3.75rem;
+  }
+
+  .hero {
+    min-height: 82vh;
+    padding-bottom: 4.5rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-preview-note {
+    left: var(--gutter);
+    right: auto;
+    bottom: 0.9rem;
+    font-size: 0.625rem;
+  }
+
+  .venue-strip-grid,
+  .about-highlights,
+  .events-featured,
+  .events-other,
+  .reasons-grid,
+  .g-reviews-grid,
+  .form-grid,
+  .form-grid--wide,
+  .venue-details-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .g-rating-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .g-rating-actions,
+  .g-rating-actions .btn {
+    width: 100%;
+  }
+
+  .g-review-head {
+    flex-wrap: wrap;
+  }
+
+  .venue-strip-item,
+  .event-list-item {
+    border-right: 0;
+    border-bottom: 1px solid var(--color-border);
+    padding: 1.25rem 0;
+  }
+
+  .venue-strip-item:last-child,
+  .event-list-item:last-child {
+    border-bottom: 0;
+  }
+
+  .about-accent-box {
+    margin: 1rem 0 0;
+    max-width: none;
+  }
+
+  .preview-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .preview-tile--wide,
+  .preview-tile--narrow,
+  .preview-tile--third,
+  .preview-tile--half {
+    grid-column: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .preview-tile .media-frame {
+    min-height: 0;
+  }
+
+  .gallery-grid,
+  .video-reels-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-card,
+  .gallery-card.is-wide,
+  .gallery-card.is-half {
+    grid-column: auto;
+  }
+
+  .gallery-card.is-wide .media-frame {
+    aspect-ratio: 4 / 3;
+  }
+
+  .map-pin-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .map-embed-frame {
+    height: 220px;
+  }
+
+  .map-panel--home {
+    max-width: 100%;
+    justify-self: stretch;
+  }
+
+  .map-panel--home .map-embed-frame {
+    height: 180px;
+  }
+
+  .cta-band--compact .cta-band-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cta-band--compact .cta-band-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .location-actions,
+  .cta-band-actions,
+  .form-submit-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .location-actions .btn,
+  .cta-band-actions .btn,
+  .form-submit-row .btn {
+    width: 100%;
+  }
+
+  .lightbox-prev,
+  .lightbox-next {
+    top: auto;
+    bottom: 1rem;
+    transform: none;
+  }
+
+  .lightbox-prev {
+    left: 1rem;
+  }
+
+  .lightbox-next {
+    right: 1rem;
+  }
+
+  .lightbox-caption {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-bottom: 3.5rem;
+  }
+
+  .floating-enquiry {
+    right: 0.9rem;
+    bottom: 0.9rem;
+    padding: 0.6rem 0.9rem;
+    font-size: 0.6875rem;
+  }
+
+  .site-footer {
+    padding-bottom: 5rem;
+  }
+
+  .brand-name {
+    font-size: 1.25rem;
+  }
+}
+
+/* Very small phones (320px - 360px) */
+@media (max-width: 360px) {
+  .brand-mark {
+    width: 30px;
+    height: 30px;
+  }
+
+  .brand-sub {
+    letter-spacing: 0.14em;
+  }
+
+  .filter-btn {
+    padding: 0.5rem 0.9rem;
+    font-size: 0.6875rem;
+  }
+
+  .floating-enquiry span {
+    display: none;
+  }
+}

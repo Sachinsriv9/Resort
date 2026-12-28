@@ -1,0 +1,7 @@
+# Arya Lawn — Robots Configuration
+# Update Sitemap URL once the production domain is live.
+
+User-agent: *
+Allow: /
+
+# Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
